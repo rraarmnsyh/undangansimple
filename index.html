@@ -1,4 +1,5 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="color-scheme" content="only light">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Undangan Pernikahan Rama &amp; Shinta</title>
 <meta name="claude:search" content="Undangan pernikahan digital berbahasa Indonesia dengan sampul, jadwal acara, hitung mundur, cerita cinta, amplop digital, dan kirim ucapan. Bernuansa biru dan merah muda dengan bingkai lengkung, tirai pembuka, kelopak berjatuhan, dan animasi gulir.">
@@ -64,7 +65,7 @@ $('salin').onclick=async e=>{try{await navigator.clipboard.writeText($('rek').te
 function wa(){$('kirim').href=`https://wa.me/${D.wa}?text=`+encodeURIComponent(`Ucapan dari ${$('nama').value} (${$('hadir').value}): ${$('pesan').value}`)}document.addEventListener('input',wa);wa();
 const diam=matchMedia('(prefers-reduced-motion:reduce)').matches;
 function buat(c,t){const e=document.createElement('div');e.className=c;e.textContent=t||'';e.setAttribute('aria-hidden','true');document.body.append(e);return e}
-for(let i=0;i<18;i++){const e=buat('jatuh',i%3?'♥':'✿');e.style.cssText=`left:${Math.random()*100}%;font-size:${10+Math.random()*16}px;animation-duration:${7+Math.random()*8}s;animation-delay:${-Math.random()*12}s`}
+for(let i=0;i<18;i++){const e=buat('jatuh',i%3?'♥\uFE0E':'✿\uFE0E');e.style.cssText=`left:${Math.random()*100}%;font-size:${10+Math.random()*16}px;animation-duration:${7+Math.random()*8}s;animation-delay:${-Math.random()*12}s`}
 if(!diam){const io=new IntersectionObserver(a=>a.forEach(x=>x.target.classList.toggle('in',x.isIntersecting)),{threshold:.12});
 document.querySelectorAll('#isi section>:not(.story,.days),.days>div,.story>*').forEach((e,i)=>{e.classList.add('r');if(e.parentElement.className=='story')e.classList.add(i%2?'kiri':'kanan');if(e.parentElement.className=='days')e.style.transitionDelay=[...e.parentElement.children].indexOf(e)*.2+'s';io.observe(e)})}
 const bar=buat('');bar.id='bar';

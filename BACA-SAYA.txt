@@ -1,0 +1,8 @@
+CARA PAKAI
+1. Ekstrak ZIP, lalu buka index.html di browser.
+2. Ganti nama, tanggal, lokasi, dan nomor WhatsApp (format 628...) di bagian "GANTI DATA DI SINI" di index.html.
+3. Teks tanggal di kalender, jam, alamat, orang tua, cerita, dan rekening diubah langsung di index.html.
+4. Ganti foto atau lagu dengan menimpa file bernama sama di folder foto/ atau lagu.mp3.
+5. Untuk online, unggah seluruh isi folder ke layanan hosting statis.
+
+Ilustrasi bertanda @papillonabii dan rednote milik pembuatnya: minta izin atau ganti sebelum disebar.
